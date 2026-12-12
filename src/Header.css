@@ -1,0 +1,109 @@
+.store-header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  padding: 0 clamp(20px, 6vw, 76px);
+  border-bottom: 1px solid rgba(37, 64, 47, 0.08);
+  background: #fbfcf9;
+  color: #23392d;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.store-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  text-decoration: none;
+}
+
+.store-brand-mark {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 9px;
+  background: #294d3a;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.store-brand-light {
+  color: #6f7e72;
+  font-weight: 500;
+}
+
+.store-navigation {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 35px);
+}
+
+.store-navigation a {
+  color: #66746a;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 150ms ease, background 150ms ease;
+}
+
+.store-navigation a:hover {
+  color: #294d3a;
+}
+
+.store-navigation .store-navigation-cta {
+  display: inline-flex;
+  min-height: 37px;
+  align-items: center;
+  gap: 8px;
+  border-radius: 7px;
+  padding: 0 14px;
+  background: #294d3a;
+  color: #fff;
+}
+
+.store-navigation .store-navigation-cta:hover {
+  background: #203d2d;
+  color: #fff;
+}
+
+.store-navigation a:focus-visible,
+.store-brand:focus-visible {
+  outline: 3px solid rgba(81, 125, 90, 0.35);
+  outline-offset: 4px;
+}
+
+@media (max-width: 520px) {
+  .store-header {
+    min-height: 64px;
+    padding: 0 16px;
+  }
+
+  .store-navigation {
+    gap: 13px;
+  }
+
+  .store-navigation a {
+    font-size: 11px;
+  }
+
+  .store-navigation a:nth-child(2),
+  .store-navigation a:nth-child(3) {
+    display: none;
+  }
+
+  .store-navigation .store-navigation-cta {
+    min-height: 34px;
+    padding: 0 11px;
+  }
+}

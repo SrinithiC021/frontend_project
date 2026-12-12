@@ -1,0 +1,434 @@
+.support-page {
+  --support-ink: #1e3028;
+  --support-muted: #79837d;
+  --support-green: #294d3a;
+  --support-border: #e6e9e3;
+  min-height: calc(100vh - 48px);
+  padding: clamp(32px, 6vw, 76px) 24px 24px;
+  background:
+    radial-gradient(ellipse at 12% 12%, rgba(216, 228, 213, 0.48), transparent 34%),
+    #f6f7f3;
+  color: var(--support-ink);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.support-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(360px, 1.05fr);
+  width: min(100%, 1000px);
+  min-height: 590px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid rgba(37, 64, 47, 0.08);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 30px 80px rgba(34, 54, 41, 0.1), 0 4px 14px rgba(34, 54, 41, 0.04);
+}
+
+.support-story {
+  position: relative;
+  display: flex;
+  min-height: 590px;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 38px 42px;
+  background:
+    radial-gradient(ellipse at 76% 75%, rgba(151, 174, 127, 0.38), transparent 35%),
+    linear-gradient(145deg, #193a2b 0%, #274c37 52%, #375b40 100%);
+  color: #fff;
+}
+
+.support-brand {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.support-brand-mark {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.52);
+  border-radius: 10px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1;
+}
+
+.support-story-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 390px;
+  margin-top: 40px;
+}
+
+.support-eyebrow {
+  margin: 0 0 15px;
+  color: #829987;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.support-story .support-eyebrow {
+  color: #c2d2b7;
+}
+
+.support-story h1 {
+  max-width: 390px;
+  margin: 0;
+  color: #fffdf8;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(38px, 4.6vw, 54px);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+}
+
+.support-story-description {
+  max-width: 340px;
+  margin: 22px 0 0;
+  color: rgba(245, 248, 239, 0.76);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.support-note {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+.support-note-sparkle {
+  color: #d3dc9f;
+  font-size: 18px;
+}
+
+.support-orbit {
+  position: absolute;
+  display: block;
+  border: 1px solid rgba(221, 231, 207, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.support-orbit-one {
+  width: 360px;
+  height: 360px;
+  right: -138px;
+  bottom: -96px;
+}
+
+.support-orbit-two {
+  width: 270px;
+  height: 270px;
+  right: -93px;
+  bottom: -50px;
+}
+
+.support-orbit-three {
+  width: 180px;
+  height: 180px;
+  right: -48px;
+  bottom: -5px;
+  background: rgba(222, 231, 208, 0.035);
+}
+
+.support-form-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 56px clamp(36px, 6vw, 76px);
+}
+
+.support-form-heading {
+  margin-bottom: 32px;
+}
+
+.support-form-heading .support-eyebrow {
+  margin-bottom: 11px;
+}
+
+.support-form-heading h2 {
+  margin: 0;
+  color: var(--support-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(27px, 3.2vw, 34px);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+}
+
+.support-form-heading > p:last-child {
+  margin: 10px 0 0;
+  color: var(--support-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.support-form {
+  display: grid;
+  gap: 21px;
+}
+
+.support-field {
+  display: grid;
+  gap: 9px;
+  color: #39483f;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.support-field input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 49px;
+  border: 1px solid var(--support-border);
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: var(--support-ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.support-field > input,
+.support-password-wrap input {
+  padding: 0 14px;
+}
+
+.support-field input::placeholder {
+  color: #a4aca5;
+}
+
+.support-field input:focus {
+  border-color: #668d70;
+  box-shadow: 0 0 0 3px rgba(84, 125, 91, 0.12);
+}
+
+.support-field input[aria-invalid="true"] {
+  border-color: #bf6159;
+}
+
+.support-password-wrap {
+  position: relative;
+  display: block;
+}
+
+.support-password-wrap input {
+  padding-right: 61px;
+}
+
+.support-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  padding: 5px;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: #637469;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.support-password-toggle:hover {
+  color: var(--support-green);
+}
+
+.support-field-error {
+  color: #a63e39;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.support-feedback {
+  margin: -4px 0 0;
+  border-radius: 8px;
+  padding: 11px 13px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.support-feedback-error {
+  background: #fff2f0;
+  color: #9c3933;
+}
+
+.support-feedback-success {
+  background: #edf5ed;
+  color: #2e6339;
+}
+
+.support-submit {
+  display: flex;
+  min-height: 49px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 2px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--support-green);
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.support-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #203d2d;
+}
+
+.support-submit:focus-visible,
+.support-password-toggle:focus-visible {
+  outline: 3px solid rgba(81, 125, 90, 0.35);
+  outline-offset: 3px;
+}
+
+.support-submit:disabled {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+.support-submit span {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.support-signup {
+  margin: 23px 0 0;
+  color: var(--support-muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.support-signup a {
+  color: var(--support-green);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.support-signup a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.support-trust {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 36px;
+  color: #8a948d;
+  font-size: 10px;
+}
+
+.support-trust-icon {
+  display: grid;
+  width: 15px;
+  height: 15px;
+  place-items: center;
+  border-radius: 50%;
+  background: #edf3eb;
+  color: #4b7452;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.support-footer {
+  margin: 19px auto 0;
+  color: #929b93;
+  font-size: 11px;
+  letter-spacing: 0.035em;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .support-page {
+    min-height: calc(100vh - 32px);
+    padding: 28px 16px 20px;
+  }
+
+  .support-card {
+    grid-template-columns: 1fr;
+    max-width: 490px;
+    border-radius: 18px;
+  }
+
+  .support-story {
+    min-height: 270px;
+    padding: 25px 28px;
+  }
+
+  .support-story-copy {
+    margin-top: 34px;
+  }
+
+  .support-story h1 {
+    max-width: 370px;
+    font-size: clamp(34px, 8vw, 44px);
+  }
+
+  .support-story-description {
+    max-width: 370px;
+    margin-top: 13px;
+    font-size: 12px;
+  }
+
+  .support-note {
+    display: none;
+  }
+
+  .support-form-panel {
+    padding: 34px 28px 30px;
+  }
+
+  .support-form-heading {
+    margin-bottom: 25px;
+  }
+
+  .support-trust {
+    margin-top: 27px;
+  }
+}
+
+@media (max-width: 380px) {
+  .support-page {
+    padding-right: 11px;
+    padding-left: 11px;
+  }
+
+  .support-form-panel {
+    padding-right: 21px;
+    padding-left: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .support-field input,
+  .support-submit {
+    transition: none;
+  }
+}
